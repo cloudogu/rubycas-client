@@ -231,7 +231,7 @@ module CASClient
     private
 
     def https_connection(uri)
-      https = Net::HTTP::Proxy(proxy_host, proxy_port).new(uri.host, uri.port)
+      https = Net::HTTP::Proxy(proxy_host, proxy_port).new(uri.hostname, uri.port)
       https.use_ssl = (uri.scheme == 'https')
       https.verify_mode = (@force_ssl_verification ? OpenSSL::SSL::VERIFY_PEER : OpenSSL::SSL::VERIFY_NONE)
       https
