@@ -5,7 +5,8 @@ module ActiveRecordHelpers
   class << self
     def setup_active_record
       config_file = File.open("spec/database.yml")
-      db_config = HashWithIndifferentAccess.new(YAML.load(config_file))
+
+      db_config = HashWithIndifferentAccess.new(YAML.safe_load(config_file, permitted_classes: [Time]))
       ActiveRecord::Base.establish_connection(db_config[(RUBY_PLATFORM == "java") ? :testjruby : :test])
       ActiveRecord::Migration.verbose = false
       RubyCasTables.migrate(:up)

@@ -98,7 +98,7 @@ module CASClient
          nil
        elsif !encode_extra_attributes_as
          begin
-           YAML.load(value)
+           YAML.safe_load(value, permitted_classes: [Time])
          rescue ArgumentError => e
            raise ArgumentError, "Error parsing extra attribute with value #{value} as YAML: #{e}"
          end
@@ -112,7 +112,7 @@ module CASClient
          elsif encode_extra_attributes_as == :raw
            value
          else
-           YAML.load(value)
+           YAML.safe_load(value, permitted_classes: [Time])
          end
        end
 
