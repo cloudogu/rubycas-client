@@ -6,6 +6,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+### Added
+- git ignore file
+
 ### Fixed
 * Fixed `YAML.load`-call to make it possible to work with ruby 3.x.
     * Replace `YAML.load` with `YAML.safe_load` to be able to pass allowed Dependencies as in Ruby 3.x `Time` is no longer allowed by default
