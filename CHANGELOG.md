@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v2.4.1] - 2026-12-21
+### Fixed
+- Ruby 4.0 compatibility
+    - Declare `logger`, `pstore` and `rexml` as dependencies, as Ruby 4.0 no longer ships them as default gems
+    - Replace `CGI.parse`, removed in Ruby 4.0, with `URI.decode_www_form`
+    - Require only `cgi/escape` instead of the removed `cgi` library
+    - Replace `File.exists?`, removed in Ruby 3.2, with `File.exist?`
+
 ## [v2.4.0] - 2023-06-15
 ### Added
 - git ignore file

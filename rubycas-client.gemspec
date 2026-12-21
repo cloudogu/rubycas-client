@@ -23,6 +23,9 @@ Gem::Specification.new do |gem|
   gem.require_paths = ["lib"]
 
   gem.add_dependency("activesupport")
+  gem.add_dependency("logger")
+  gem.add_dependency("pstore")
+  gem.add_dependency("rexml")
   gem.add_development_dependency("rake")
   gem.add_development_dependency("database_cleaner", "~> 1.0.0")
   gem.add_development_dependency("json")

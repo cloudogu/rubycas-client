@@ -276,7 +276,9 @@ module CASClient
     end
 
     def query_to_hash(query)
-      CGI.parse(query)
+      URI.decode_www_form(query).each_with_object({}) do |(key, value), hash|
+        (hash[key] ||= []) << value
+      end
     end
 
     def hash_to_query(hash)
