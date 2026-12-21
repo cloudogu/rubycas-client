@@ -14,7 +14,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
     - Replace `CGI.parse`, removed in Ruby 4.0, with `URI.decode_www_form`
     - Require only `cgi/escape` instead of the removed `cgi` library
     - Replace `File.exists?`, removed in Ruby 3.2, with `File.exist?`
-- Development setup: remove the Rubinius-only `rubysl` gem, update `rspec` to 3.x and `fuubar` to 2.x and fetch gems over HTTPS, so `bundle install` and `rake build` work again
+- Development setup: remove the Rubinius-only `rubysl` gem and fetch gems over HTTPS, so `bundle install` and `rake build` work again
+
+### Removed
+- Remove unused development dependencies
 
 ## [v2.4.0] - 2023-06-15
 ### Added

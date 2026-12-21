@@ -27,15 +27,4 @@ Gem::Specification.new do |gem|
   gem.add_dependency("pstore")
   gem.add_dependency("rexml")
   gem.add_development_dependency("rake")
-  gem.add_development_dependency("database_cleaner", "~> 1.0.0")
-  gem.add_development_dependency("json")
-  gem.add_development_dependency("rspec", "~> 3.13")
-  gem.add_development_dependency("appraisal")
-  gem.add_development_dependency("rails")
-  gem.add_development_dependency("simplecov")
-  if defined?(JRUBY_VERSION)
-    gem.add_development_dependency("activerecord-jdbcsqlite3-adapter")
-  else
-    gem.add_development_dependency("sqlite3")
-  end
 end
