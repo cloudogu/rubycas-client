@@ -25,6 +25,6 @@ Gem::Specification.new do |gem|
   gem.add_dependency("activesupport")
   gem.add_dependency("logger")
   gem.add_dependency("pstore")
-  gem.add_dependency("rexml")
+  gem.add_dependency("rexml", ">= 3.3.9")
   gem.add_development_dependency("rake")
 end
