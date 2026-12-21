@@ -16,9 +16,7 @@ Gem::Specification.new do |gem|
   gem.rdoc_options = ["--main", "README.rdoc"]
   gem.version       = CasClient::VERSION
 
-  gem.files         = Dir['**/*']
-  gem.executables   = gem.files.grep(%r{^bin/}).map{ |f| File.basename(f) }
-  gem.test_files    = gem.files.grep(%r{^(test|spec|features)/})
+  gem.files         = Dir['lib/**/*', 'rails_generators/**/*', 'CHANGELOG.md', 'LICENSE.txt', 'README.rdoc', 'VERSION']
   gem.name          = "rubycas-client"
   gem.require_paths = ["lib"]
 

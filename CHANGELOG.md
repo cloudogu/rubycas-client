@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
     - Require only `cgi/escape` instead of the removed `cgi` library
     - Replace `File.exists?`, removed in Ruby 3.2, with `File.exist?`
     - Require `rexml` 3.3.9 or later
+- Package only the library files into the gem instead of everything in the working folder, such as earlier builds in `pkg/` or `vendor/bundle`
 - Development setup: remove the Rubinius-only `rubysl` gem and fetch gems over HTTPS, so `bundle install` and `rake build` work again
 
 ### Removed
