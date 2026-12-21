@@ -276,7 +276,8 @@ module CASClient
     end
 
     def query_to_hash(query)
-      URI.decode_www_form(query).each_with_object({}) do |(key, value), hash|
+      pairs = query.split(/[&;]/).reject(&:empty?).join('&')
+      URI.decode_www_form(pairs, Encoding::BINARY).each_with_object({}) do |(key, value), hash|
         (hash[key] ||= []) << value
       end
     end
