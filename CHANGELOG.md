@@ -18,6 +18,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Package only the library files into the gem instead of everything in the working folder, such as earlier builds in `pkg/` or `vendor/bundle`
 - Development setup: remove the Rubinius-only `rubysl` gem and fetch gems over HTTPS, so `bundle install` and `rake build` work again
 
+### Changed
+- Convert the README to Markdown and describe the Cloudogu fork in its introduction
+
 ### Removed
 - Remove unused development dependencies
 

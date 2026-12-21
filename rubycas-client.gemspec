@@ -10,13 +10,13 @@ Gem::Specification.new do |gem|
   gem.homepage = "https://github.com/rubycas/rubycas-client"
   gem.extra_rdoc_files = [
     "LICENSE.txt",
-    "README.rdoc"
+    "README.md"
   ]
   gem.licenses = ["MIT"]
-  gem.rdoc_options = ["--main", "README.rdoc"]
+  gem.rdoc_options = ["--main", "README.md"]
   gem.version       = CasClient::VERSION
 
-  gem.files         = Dir['lib/**/*', 'rails_generators/**/*', 'CHANGELOG.md', 'LICENSE.txt', 'README.rdoc', 'VERSION']
+  gem.files         = Dir['lib/**/*', 'rails_generators/**/*', 'CHANGELOG.md', 'LICENSE.txt', 'README.md', 'VERSION']
   gem.name          = "rubycas-client"
   gem.require_paths = ["lib"]
 
