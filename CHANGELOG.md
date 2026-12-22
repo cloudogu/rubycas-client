@@ -20,6 +20,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 - Convert the README to Markdown and describe the Cloudogu fork in its introduction
+- Keep query keys without a value when rebuilding the validate, proxy and logout URLs: `?flag&x=1` now becomes `?flag=&x=1` instead of `?x=1`
 
 ### Removed
 - Remove unused development dependencies
