@@ -7,7 +7,7 @@ Gem::Specification.new do |gem|
   gem.email         = ["matt@soupmatt.com"]
   gem.summary = %q{Client library for the Central Authentication Service (CAS) protocol.}
   gem.description = %q{Client library for the Central Authentication Service (CAS) protocol.}
-  gem.homepage = "https://github.com/rubycas/rubycas-client"
+  gem.homepage = "https://github.com/cloudogu/rubycas-client"
   gem.extra_rdoc_files = [
     "LICENSE.txt",
     "README.md"
