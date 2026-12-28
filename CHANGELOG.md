@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [v2.4.1] - 2026-12-21
+## [v2.4.1] - 2026-12-28
 ### Fixed
 - Ruby 4.0 compatibility
     - Declare `logger`, `pstore` and `rexml` as dependencies, as Ruby 4.0 no longer ships them as default gems
