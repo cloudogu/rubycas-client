@@ -1,5 +1,5 @@
 require 'uri'
-require 'cgi'
+require 'cgi/escape'
 require 'logger'
 require 'net/https'
 require 'rexml/document'
