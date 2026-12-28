@@ -7,32 +7,22 @@ Gem::Specification.new do |gem|
   gem.email         = ["matt@soupmatt.com"]
   gem.summary = %q{Client library for the Central Authentication Service (CAS) protocol.}
   gem.description = %q{Client library for the Central Authentication Service (CAS) protocol.}
-  gem.homepage = "https://github.com/rubycas/rubycas-client"
+  gem.homepage = "https://github.com/cloudogu/rubycas-client"
   gem.extra_rdoc_files = [
     "LICENSE.txt",
-    "README.rdoc"
+    "README.md"
   ]
   gem.licenses = ["MIT"]
-  gem.rdoc_options = ["--main", "README.rdoc"]
+  gem.rdoc_options = ["--main", "README.md"]
   gem.version       = CasClient::VERSION
 
-  gem.files         = Dir['**/*']
-  gem.executables   = gem.files.grep(%r{^bin/}).map{ |f| File.basename(f) }
-  gem.test_files    = gem.files.grep(%r{^(test|spec|features)/})
+  gem.files         = Dir['lib/**/*', 'rails_generators/**/*', 'CHANGELOG.md', 'LICENSE.txt', 'README.md', 'VERSION']
   gem.name          = "rubycas-client"
   gem.require_paths = ["lib"]
 
   gem.add_dependency("activesupport")
+  gem.add_dependency("logger")
+  gem.add_dependency("pstore")
+  gem.add_dependency("rexml", ">= 3.3.9")
   gem.add_development_dependency("rake")
-  gem.add_development_dependency("database_cleaner", "~> 1.0.0")
-  gem.add_development_dependency("json")
-  gem.add_development_dependency("rspec", "~> 2.14.0")
-  gem.add_development_dependency("appraisal")
-  gem.add_development_dependency("rails")
-  gem.add_development_dependency("simplecov")
-  if defined?(JRUBY_VERSION)
-    gem.add_development_dependency("activerecord-jdbcsqlite3-adapter")
-  else
-    gem.add_development_dependency("sqlite3")
-  end
 end

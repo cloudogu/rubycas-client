@@ -276,7 +276,10 @@ module CASClient
     end
 
     def query_to_hash(query)
-      CGI.parse(query)
+      normalized = query.split(/[&;]/).reject(&:empty?).join('&')
+      URI.decode_www_form(normalized, Encoding::BINARY)
+        .group_by(&:first)
+        .transform_values { |pairs| pairs.map(&:last) }
     end
 
     def hash_to_query(hash)
